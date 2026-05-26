@@ -50,7 +50,7 @@ export default function Home() {
                 className="text-4xl md:text-5xl font-extrabold tracking-[-0.04em] leading-[1.1] mb-5"
                 style={{ color: "#f4f7ff" }}
               >
-                Phil Town intrinsic value,{" "}
+                Rule One intrinsic value,{" "}
                 <span style={{ color: "#4f8ef7" }}>
                   right on Yahoo Finance
                 </span>
@@ -136,7 +136,7 @@ export default function Home() {
               className="text-2xl font-bold tracking-[-0.03em] mb-6"
               style={{ color: "#f4f7ff" }}
             >
-              Phil Town&apos;s Rule One formula, step by step
+              The Rule One formula, step by step
             </h3>
             <p
               className="text-[14px] leading-relaxed mb-8"
@@ -258,8 +258,7 @@ export default function Home() {
       <footer className="border-t py-8 px-6" style={{ borderColor: "#181c28" }}>
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
           <span className="text-[12px]" style={{ color: "#252b3b" }}>
-            Not affiliated with Phil Town, Rule One Investing, Yahoo Finance, or
-            Robinhood.
+            Not affiliated with Rule One Investing or Yahoo Finance.
           </span>
           <div className="flex gap-5">
             <Link
@@ -280,7 +279,7 @@ const features = [
   {
     icon: "⚡",
     title: "Instant valuation",
-    body: "Open the popup on any Yahoo Finance or Robinhood quote page and see intrinsic value immediately — no copy-paste, no spreadsheet.",
+    body: "Open the popup on any Yahoo Finance quote page and see intrinsic value immediately — no copy-paste, no spreadsheet.",
   },
   {
     icon: "🎯",

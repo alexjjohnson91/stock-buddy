@@ -79,10 +79,9 @@ export default function PrivacyPage() {
                 Network requests
               </h2>
               <p className="text-[14px] leading-relaxed" style={{ color: "#4e5870" }}>
-                When you open the popup on a Yahoo Finance or Robinhood quote
-                page, the extension fetches publicly available financial data
-                (EPS, analyst growth estimates, PE ratio) directly from Yahoo
-                Finance&apos;s API on your behalf. No request is routed through any
+                When you open the popup on a Yahoo Finance quote page, the
+                extension fetches publicly available financial data (EPS,
+                analyst growth estimates, PE ratio) on your behalf. No request is routed through any
                 developer-owned server. No data from those responses is stored
                 beyond the current browser session.
               </p>
@@ -144,8 +143,8 @@ export default function PrivacyPage() {
               </h2>
               <p className="text-[14px] leading-relaxed" style={{ color: "#4e5870" }}>
                 The extension does not integrate analytics, advertising, or any
-                third-party SDK. It has no affiliation with Yahoo Finance,
-                Robinhood, or Phil Town / Rule One Investing.
+                third-party SDK. It has no affiliation with Yahoo Finance or
+                Rule One Investing.
               </p>
             </section>
 
@@ -175,8 +174,7 @@ export default function PrivacyPage() {
       <footer className="border-t py-8 px-6" style={{ borderColor: "#181c28" }}>
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
           <span className="text-[12px]" style={{ color: "#252b3b" }}>
-            Not affiliated with Phil Town, Rule One Investing, Yahoo Finance, or
-            Robinhood.
+            Not affiliated with Rule One Investing or Yahoo Finance.
           </span>
           <Link
             href="/"

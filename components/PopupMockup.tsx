@@ -14,41 +14,45 @@ interface MockData {
   indicator: Indicator;
   growthRate: string;
   pe: string;
+  futurePE: string;
 }
 
 const examples: MockData[] = [
   {
     ticker: "AAPL",
     currentPrice: "$211.45",
-    sticker: "$148.20",
-    buyPrice: "$74.10",
-    futurePrice: "$383.50",
-    cagr: "6.1%",
+    sticker: "$72.68",
+    buyPrice: "$36.34",
+    futurePrice: "$294.03",
+    cagr: "3.4%",
     indicator: "AVOID",
     growthRate: "9.0",
     pe: "31.2",
+    futurePE: "18.0",
   },
   {
-    ticker: "MSFT",
-    currentPrice: "$422.18",
-    sticker: "$510.40",
-    buyPrice: "$255.20",
-    futurePrice: "$1,320.10",
-    cagr: "12.0%",
+    ticker: "AMZN",
+    currentPrice: "$185.00",
+    sticker: "$256.16",
+    buyPrice: "$128.08",
+    futurePrice: "$1,036.29",
+    cagr: "18.8%",
     indicator: "WATCH",
-    growthRate: "14.0",
-    pe: "35.8",
+    growthRate: "18.0",
+    pe: "40.0",
+    futurePE: "36.0",
   },
   {
-    ticker: "BRK.B",
-    currentPrice: "$523.10",
-    sticker: "$890.60",
-    buyPrice: "$445.30",
-    futurePrice: "$2,305.20",
-    cagr: "16.0%",
+    ticker: "GOOGL",
+    currentPrice: "$175.00",
+    sticker: "$410.23",
+    buyPrice: "$205.11",
+    futurePrice: "$1,659.61",
+    cagr: "25.2%",
     indicator: "BUY",
-    growthRate: "15.5",
-    pe: "22.1",
+    growthRate: "25.0",
+    pe: "22.0",
+    futurePE: "22.0",
   },
 ];
 
@@ -83,89 +87,57 @@ export function PopupMockup() {
 
       {/* Popup shell */}
       <div
-        className="w-[300px] rounded-xl shadow-2xl overflow-hidden"
+        className="w-[300px] rounded-xl overflow-hidden"
         style={{
           background: "#08090d",
           border: "1px solid #181c28",
           boxShadow: "0 32px 80px rgba(0,0,0,0.7), 0 0 0 1px #181c28",
         }}
       >
-        {/* Title bar chrome */}
+        {/* Title bar */}
         <div
           className="flex items-center gap-[6px] px-3 py-[10px] border-b"
           style={{ borderColor: "#181c28", background: "#0a0b10" }}
         >
-          <span
-            className="w-[10px] h-[10px] rounded-full"
-            style={{ background: "#2a2d38" }}
-          />
-          <span
-            className="w-[10px] h-[10px] rounded-full"
-            style={{ background: "#2a2d38" }}
-          />
-          <span
-            className="w-[10px] h-[10px] rounded-full"
-            style={{ background: "#2a2d38" }}
-          />
-          <span
-            className="ml-2 text-[10px] font-medium tracking-wide"
-            style={{ color: "#4e5870" }}
-          >
+          <span className="w-[10px] h-[10px] rounded-full" style={{ background: "#2a2d38" }} />
+          <span className="w-[10px] h-[10px] rounded-full" style={{ background: "#2a2d38" }} />
+          <span className="w-[10px] h-[10px] rounded-full" style={{ background: "#2a2d38" }} />
+          <span className="ml-2 text-[10px] font-medium tracking-wide" style={{ color: "#4e5870" }}>
             Rule One Valuation
           </span>
         </div>
 
-        {/* Popup body */}
+        {/* Body */}
         <div className="p-4">
-          {/* Header row */}
+          {/* Header */}
           <div className="flex justify-between items-center mb-4">
-            <span
-              className="text-[22px] font-extrabold tracking-[-0.03em]"
-              style={{ color: "#f4f7ff" }}
-            >
+            <span className="text-[22px] font-extrabold tracking-[-0.03em]" style={{ color: "#f4f7ff" }}>
               {d.ticker}
             </span>
-            <span
-              className="text-[15px] font-medium tabular-nums tracking-[-0.01em]"
-              style={{ color: "#4e5870" }}
-            >
+            <span className="text-[15px] font-medium tabular-nums tracking-[-0.01em]" style={{ color: "#4e5870" }}>
               {d.currentPrice}
             </span>
           </div>
 
           {/* Chip */}
-          <div className={`chip ${chipClass[d.indicator]} mb-4`}>
-            {d.indicator}
-          </div>
+          <div className={`chip ${chipClass[d.indicator]} mb-4`}>{d.indicator}</div>
 
           {/* Values table */}
           <table className="w-full border-collapse mb-[14px]">
             <tbody>
               <tr>
-                <th
-                  className="text-left font-normal text-[11px] py-1"
-                  style={{ color: "#4e5870" }}
-                >
+                <th className="text-left font-normal text-[11px] py-1" style={{ color: "#4e5870" }}>
                   Intrinsic Value
                 </th>
-                <td
-                  className="text-right tabular-nums text-[19px] font-bold tracking-[-0.03em] py-1"
-                  style={{ color: "#f4f7ff" }}
-                >
+                <td className="text-right tabular-nums text-[19px] font-bold tracking-[-0.03em] py-1" style={{ color: "#f4f7ff" }}>
                   {d.sticker}
                 </td>
               </tr>
               <tr>
-                <th
-                  className="text-left font-normal text-[11px] pt-1 pb-[2px]"
-                  style={{ color: "#4e5870" }}
-                >
+                <th className="text-left font-normal text-[11px] pt-1 pb-[2px]" style={{ color: "#4e5870" }}>
                   MOS Buy Price
                 </th>
-                <td
-                  className="text-right tabular-nums text-[16px] font-semibold pt-1 pb-[6px]"
-                  style={{ color: "#c8cfe0" }}
-                >
+                <td className="text-right tabular-nums text-[16px] font-semibold pt-1 pb-[6px]" style={{ color: "#c8cfe0" }}>
                   {d.buyPrice}
                 </td>
               </tr>
@@ -184,37 +156,25 @@ export function PopupMockup() {
                 </td>
               </tr>
               <tr>
-                <th
-                  className="text-left font-normal text-[11px] py-1"
-                  style={{ color: "#4e5870" }}
-                >
+                <th className="text-left font-normal text-[11px] py-1" style={{ color: "#4e5870" }}>
                   Future Price (10yr)
                 </th>
-                <td
-                  className="text-right tabular-nums text-[13px] font-medium py-1"
-                  style={{ color: "#edf0f7" }}
-                >
+                <td className="text-right tabular-nums text-[13px] font-medium py-1" style={{ color: "#edf0f7" }}>
                   {d.futurePrice}
                 </td>
               </tr>
               <tr>
-                <th
-                  className="text-left font-normal text-[11px] py-1"
-                  style={{ color: "#4e5870" }}
-                >
+                <th className="text-left font-normal text-[11px] py-1" style={{ color: "#4e5870" }}>
                   CAGR
                 </th>
-                <td
-                  className="text-right tabular-nums text-[13px] font-medium py-1"
-                  style={{ color: "#edf0f7" }}
-                >
+                <td className="text-right tabular-nums text-[13px] font-medium py-1" style={{ color: "#edf0f7" }}>
                   {d.cagr}
                 </td>
               </tr>
             </tbody>
           </table>
 
-          {/* Input row */}
+          {/* Input row (static display) */}
           <div className="flex gap-[10px] mb-2">
             <div className="flex-1">
               <label
@@ -226,20 +186,11 @@ export function PopupMockup() {
               <div className="flex items-center gap-[5px]">
                 <div
                   className="flex-1 rounded-[6px] px-[9px] py-[6px] text-[13px] font-medium tabular-nums"
-                  style={{
-                    background: "#0f1117",
-                    border: "1px solid #181c28",
-                    color: "#edf0f7",
-                  }}
+                  style={{ background: "#0f1117", border: "1px solid #181c28", color: "#edf0f7" }}
                 >
                   {d.growthRate}
                 </div>
-                <span
-                  className="text-[12px] shrink-0"
-                  style={{ color: "#4e5870" }}
-                >
-                  %
-                </span>
+                <span className="text-[12px] shrink-0" style={{ color: "#4e5870" }}>%</span>
               </div>
             </div>
             <div className="flex-1">
@@ -251,32 +202,23 @@ export function PopupMockup() {
               </label>
               <div
                 className="rounded-[6px] px-[9px] py-[6px] text-[13px] font-medium tabular-nums"
-                style={{
-                  background: "#0f1117",
-                  border: "1px solid #181c28",
-                  color: "#edf0f7",
-                }}
+                style={{ background: "#0f1117", border: "1px solid #181c28", color: "#edf0f7" }}
               >
                 {d.pe}
               </div>
             </div>
           </div>
 
+          <div className="text-[10px] mb-3 tracking-[0.02em]" style={{ color: "#252b3b" }}>
+            PE used: {d.futurePE}
+          </div>
+
           {/* Footer */}
-          <div
-            className="border-t pt-[10px] flex justify-between"
-            style={{ borderColor: "#181c28" }}
-          >
-            <span
-              className="text-[11px] font-medium cursor-pointer tracking-[0.01em] transition-colors"
-              style={{ color: "#4e5870" }}
-            >
+          <div className="border-t pt-[10px] flex justify-between" style={{ borderColor: "#181c28" }}>
+            <span className="text-[11px] font-medium tracking-[0.01em]" style={{ color: "#4e5870" }}>
               See the math
             </span>
-            <span
-              className="text-[11px] font-medium cursor-pointer tracking-[0.01em] transition-colors"
-              style={{ color: "#4e5870" }}
-            >
+            <span className="text-[11px] font-medium tracking-[0.01em]" style={{ color: "#4e5870" }}>
               Settings
             </span>
           </div>

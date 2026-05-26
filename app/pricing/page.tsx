@@ -110,7 +110,7 @@ export default function PricingPage() {
       <footer className="border-t py-8 px-6" style={{ borderColor: "#181c28" }}>
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-3">
           <span className="text-[12px]" style={{ color: "#252b3b" }}>
-            Not affiliated with Phil Town, Rule One Investing, Yahoo Finance, or Robinhood.
+            Not affiliated with Rule One Investing or Yahoo Finance.
           </span>
           <div className="flex gap-5">
             <Link href="/privacy" className="text-[12px]" style={{ color: "#4e5870" }}>Privacy</Link>

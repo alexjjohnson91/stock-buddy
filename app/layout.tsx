@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rule One Valuation — Phil Town intrinsic value on Yahoo Finance",
+  title: "Rule One Valuation — Intrinsic value on Yahoo Finance",
   description:
     "Chrome extension that shows Rule One intrinsic (sticker) value and margin-of-safety buy price on any Yahoo Finance quote page. BUY / WATCH / AVOID in one click.",
 };
